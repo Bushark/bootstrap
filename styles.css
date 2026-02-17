@@ -1,0 +1,105 @@
+:root {
+  --cisco-blue: #0a4fa3;
+  --cisco-dark: #03264c;
+  --surface: #ffffff;
+  --panel: #f5f9ff;
+  --line: #d7e3f2;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background: radial-gradient(circle at 0% 0%, #e8f3ff 0%, #f5f8ff 45%, #edf3fb 100%);
+  color: #1b2a40;
+}
+
+.bg-layer {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 90% 12%, rgba(10, 79, 163, 0.1), transparent 30%),
+    radial-gradient(circle at 8% 78%, rgba(1, 98, 182, 0.1), transparent 32%);
+}
+
+.shell {
+  border-radius: 1.2rem;
+  background: var(--surface);
+}
+
+.navbar-brand img {
+  object-fit: cover;
+}
+
+.navbar .nav-link {
+  font-weight: 600;
+}
+
+.hero-img {
+  height: clamp(250px, 46vw, 420px);
+  object-fit: cover;
+  filter: saturate(1.06);
+}
+
+.carousel-caption {
+  background: linear-gradient(90deg, rgba(3, 38, 76, 0.9), rgba(3, 38, 76, 0.5));
+  border-radius: 0.8rem;
+  padding: 0.9rem 1rem;
+  max-width: min(92%, 650px);
+  left: clamp(0.8rem, 4vw, 2.5rem);
+  right: auto;
+  bottom: clamp(0.8rem, 4vw, 2.5rem);
+}
+
+.eyebrow {
+  color: var(--cisco-blue);
+  letter-spacing: 0.07em;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+
+.strip {
+  border-radius: 1rem;
+  background: linear-gradient(90deg, var(--cisco-dark), #0a4fa3 65%, #1a78d6);
+}
+
+.gallery-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+
+.gallery-card img {
+  height: 170px;
+  object-fit: cover;
+  border-radius: 1rem 1rem 0 0;
+}
+
+.scroll-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.scroll-in.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 767.98px) {
+  .carousel-caption {
+    position: static;
+    margin: 0.7rem;
+    max-width: none;
+  }
+
+  .hero-img {
+    height: 240px;
+  }
+}
